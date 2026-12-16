@@ -1,0 +1,17 @@
+id	passage	answer	en	ur	ar	es
+P01	The autumn scholarship application deadline is 15 May.	15 May	When is the autumn scholarship deadline?	خزاں کی اسکالرشپ کی آخری تاریخ کیا ہے؟	ما آخر موعد لمنحة الخريف؟	¿Cuándo vence el plazo de la beca de otoño?
+P02	The spring scholarship application deadline is 10 November.	10 November	When do spring grant applications close?	بہار کے وظیفے کی درخواست کب تک دی جا سکتی ہے؟	متى ينتهي التقديم لمنحة الربيع؟	¿Cuál es la fecha límite para la beca de primavera?
+P03	The autumn housing application deadline is 20 June.	20 June	When must I apply for autumn housing?	خزاں میں ہاسٹل کے لیے درخواست کب تک دینی ہے؟	متى ينتهي التقديم للسكن في الخريف؟	¿Cuándo cierra la solicitud de alojamiento de otoño?
+P04	The library book loan period is 21 days.	21 days	How long can I borrow a library book?	لائبریری کی کتاب کتنے دن رکھ سکتے ہیں؟	كم مدة استعارة كتاب من المكتبة؟	¿Cuánto dura el préstamo de un libro de la biblioteca?
+P05	The library laptop loan period is 6 hours.	6 hours	How long is a laptop loan?	لیپ ٹاپ کتنی دیر کے لیے ملتا ہے؟	ما مدة إعارة الحاسوب المحمول؟	¿Cuánto tiempo puedo llevarme un portátil?
+P06	The library closes on weekdays at 21:00.	21:00	When does the library close on weekdays?	ہفتے کے عام دنوں میں کتب خانہ کب بند ہوتا ہے؟	متى تغلق المكتبة خلال أيام العمل؟	¿A qué hora cierra la biblioteca entre semana?
+P07	The library closes on weekends at 17:00.	17:00	What time does the library shut on weekends?	ویک اینڈ پر لائبریری کب بند ہوتی ہے؟	متى تغلق المكتبة في عطلة نهاية الأسبوع؟	¿Cuándo cierra la biblioteca los fines de semana?
+P08	The replacement fee for a lost student card is 500 PKR.	500 PKR	What is the fee for a lost student card?	طالب علم کا کارڈ گم ہو جائے تو کتنی فیس ہے؟	كم رسوم استبدال بطاقة الطالب المفقودة؟	¿Cuánto cuesta reponer la tarjeta de estudiante perdida?
+P09	The replacement fee for a lost housing key is 800 PKR.	800 PKR	How much to replace a lost dorm key?	ہاسٹل کی چابی کھو جائے تو کتنا خرچ ہوگا؟	ما رسوم استبدال مفتاح السكن المفقود؟	¿Cuánto cuesta reemplazar la llave de la residencia?
+P10	The thesis submission deadline is 30 July.	30 July	When is the thesis due?	مقالہ جمع کروانے کی آخری تاریخ کیا ہے؟	ما الموعد النهائي لتسليم الرسالة؟	¿Cuándo debo entregar la tesis?
+P11	The thesis defense takes place in Room B12.	Room B12	Where is the thesis defense?	تھیسس کا دفاع کس کمرے میں ہوگا؟	أين تتم مناقشة الرسالة؟	¿Dónde es la defensa de la tesis?
+P12	The airport shuttle leaves at 08:30.	08:30	When does the airport shuttle leave?	ایئرپورٹ کی بس کب چلتی ہے؟	متى تنطلق حافلة المطار؟	¿A qué hora sale el autobús al aeropuerto?
+N01			When does the library open on weekends?	ویک اینڈ پر لائبریری کب کھلتی ہے؟	متى تفتح المكتبة في عطلة نهاية الأسبوع؟	¿Cuándo abre la biblioteca los fines de semana?
+N02			How much is the airport shuttle fare?	ایئرپورٹ کی بس کا کرایہ کیا ہے؟	كم أجرة حافلة المطار؟	¿Cuánto cuesta el autobús al aeropuerto?
+N03			Who supervises the thesis?	مقالے کا نگران کون ہے؟	من يشرف على الرسالة؟	¿Quién dirige la tesis?
+N04			Where is the swimming pool?	سوئمنگ پول کہاں ہے؟	أين المسبح؟	¿Dónde está la piscina?
